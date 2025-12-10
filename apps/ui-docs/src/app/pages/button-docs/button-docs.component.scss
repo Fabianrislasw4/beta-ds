@@ -1,0 +1,22 @@
+h1 {
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+.demo-row {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+pre {
+  background: #1c55c7;
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+}

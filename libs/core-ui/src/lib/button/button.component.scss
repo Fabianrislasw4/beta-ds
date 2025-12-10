@@ -1,0 +1,65 @@
+.tk-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+  outline: none;
+
+  /* Sizes */
+  &--sm {
+    padding: var(--space-xs) var(--space-sm);
+    font-size: 12px;
+  }
+
+  &--md {
+    padding: var(--space-sm) var(--space-md);
+    font-size: 14px;
+  }
+
+  &--lg {
+    padding: var(--space-md) var(--space-lg);
+    font-size: 16px;
+  }
+
+  /* Solid Variant */
+  &--solid.tk-button--primary {
+    background: var(--color-primary);
+    color: white;
+  }
+  &--solid.tk-button--primary:hover {
+    background: var(--color-primary-hover);
+  }
+
+  &--solid.tk-button--danger {
+    background: var(--color-danger);
+    color: white;
+  }
+
+  /* Outline Variant */
+  &--outline {
+    background: transparent;
+    border: 2px solid currentColor;
+  }
+
+  &--outline.tk-button--primary {
+    color: var(--color-primary);
+  }
+
+  /* Ghost Variant */
+  &--ghost {
+    background: transparent;
+    color: inherit;
+  }
+
+  /* Disabled State */
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}

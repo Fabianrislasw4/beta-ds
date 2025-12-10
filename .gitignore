@@ -40,3 +40,42 @@ Thumbs.db
 
 .nx/cache
 .nx/workspace-data
+
+.angular
+# Nx & Angular build
+/dist
+/build
+/.angular
+/.nx
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Environment files
+.env
+.env.*.local
+
+# IDE files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Storybook cache (si lo usas después)
+.storybook-out
+
+# Angular cache
+/.angular/cache
+

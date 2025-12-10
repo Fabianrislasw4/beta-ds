@@ -20,7 +20,12 @@ export default [
         'error',
         {
           type: 'element',
-          prefix: 'app',
+          prefix: [
+            'lib',
+            'tk',
+            'ds',
+            'tca'
+          ],
           style: 'kebab-case',
         },
       ],

@@ -1,17 +1,28 @@
 import { Routes } from '@angular/router';
-import { DocsLayoutComponent } from './layout/docs-layout.component';
-import { ButtonDocsComponent } from './pages/button-docs/button-docs.component';
-
 
 export const routes: Routes = [
   {
     path: '',
-    component: DocsLayoutComponent,
+    loadComponent: () =>
+      import('./pages/landing/landing-page.component').then(
+        (m) => m.LandingPageComponent
+      ),
+    pathMatch: 'full',
+  },
+  {
+    path: '',
+    loadComponent: () =>
+      import('./layout/docs-layout.component').then(
+        (m) => m.DocsLayoutComponent
+      ),
     children: [
-      {path: 'button', component: ButtonDocsComponent},
-      {path: '', redirectTo: 'button', pathMatch: 'full'},
-    ]
-  }
+      {
+        path: 'button',
+        loadComponent: () =>
+          import('./pages/button-docs/button-docs.component').then(
+            (m) => m.ButtonDocsComponent
+          ),
+      },
+    ],
+  },
 ];
-
-export const appRoutes: Routes = routes;

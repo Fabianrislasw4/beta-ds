@@ -1,10 +1,13 @@
 import { Component } from '@angular/core';
-import { TkButtonComponent } from '@beta-ds/core-ui'; // Ajustar si tu nombre de lib es diferente
+import { CommonModule } from '@angular/common';
+import { TkButtonComponent } from '@beta-ds/core-ui';
 
 @Component({
-  selector: 'app-button-docs',
   standalone: true,
-  imports: [TkButtonComponent],
+  imports: [
+    CommonModule,
+    TkButtonComponent, // ← ESTE ES EL QUE FALTABA
+  ],
   templateUrl: './button-docs.component.html',
   styleUrls: ['./button-docs.component.scss'],
 })

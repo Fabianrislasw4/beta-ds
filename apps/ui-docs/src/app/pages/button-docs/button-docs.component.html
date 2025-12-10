@@ -1,36 +1,75 @@
-<h1>Button</h1>
-<p>Componente base de botones para el Design System.</p>
+<div class="docs-header">
+  <h1 class="docs-title">Button</h1>
+  <p class="docs-description">
+    Botón base del Design System. Incluye variantes, tamaños, colores y estados
+    accesibles, diseñados para lograr consistencia en todos los productos.
+  </p>
+</div>
 
-<hr />
+<div class="docs-section">
+  <tk-button color="primary">TEST BUTTON</tk-button>
 
-<section>
-  <h2>Variantes</h2>
-  <div class="demo-row">
-    <tk-button>Primary</tk-button>
-    <tk-button color="danger">Danger</tk-button>
-    <tk-button variant="outline">Outline</tk-button>
-    <tk-button variant="ghost">Ghost</tk-button>
+  <h2 class="section-title">Variantes</h2>
+
+  <div class="demo-grid">
+    <div class="demo-card">
+      <tk-button>Primary</tk-button>
+      <span class="demo-label">Primary</span>
+    </div>
+
+    <div class="demo-card">
+      <tk-button color="danger">Danger</tk-button>
+      <span class="demo-label">Danger</span>
+    </div>
+
+    <div class="demo-card">
+      <tk-button variant="outline">Outline</tk-button>
+      <span class="demo-label">Outline</span>
+    </div>
+
+    <div class="demo-card">
+      <tk-button variant="ghost">Ghost</tk-button>
+      <span class="demo-label">Ghost</span>
+    </div>
   </div>
-</section>
+</div>
 
-<section>
-  <h2>Tamaños</h2>
-  <div class="demo-row">
-    <tk-button size="sm">Small</tk-button>
-    <tk-button size="md">Medium</tk-button>
-    <tk-button size="lg">Large</tk-button>
+<div class="docs-section">
+  <h2 class="section-title">Tamaños</h2>
+
+  <div class="demo-grid">
+    <div class="demo-card">
+      <tk-button size="sm">Small</tk-button>
+      <span class="demo-label">Small</span>
+    </div>
+
+    <div class="demo-card">
+      <tk-button size="md">Medium</tk-button>
+      <span class="demo-label">Medium</span>
+    </div>
+
+    <div class="demo-card">
+      <tk-button size="lg">Large</tk-button>
+      <span class="demo-label">Large</span>
+    </div>
   </div>
-</section>
+</div>
 
-<section>
-  <h2>Deshabilitado</h2>
-  <tk-button disabled? >Disabled</tk-button>
-</section>
+<div class="docs-section">
+  <h2 class="section-title">Estado deshabilitado</h2>
 
-<section>
-  <h2>Uso en código</h2>
+  <div class="demo-grid">
+    <div class="demo-card">
+      <tk-button>Disabled</tk-button>
+      <span class="demo-label">Disabled</span>
+    </div>
+  </div>
+</div>
 
-<pre><code>
+<div class="docs-section">
+  <h2 class="section-title">Uso en código</h2>
+
+  <pre class="code-block"><code>
 &lt;tk-button color="primary"&gt;
   Guardar
 &lt;/tk-button&gt;
@@ -38,5 +77,5 @@
 &lt;tk-button variant="outline" color="primary"&gt;
   Outline Button
 &lt;/tk-button&gt;
-</code></pre>
-</section>
+  </code></pre>
+</div>
